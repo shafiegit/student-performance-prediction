@@ -1,0 +1,16 @@
+{
+  "raw_rows": 649,
+  "columns": 33,
+  "duplicates": 0,
+  "missing": 0,
+  "invalid": 0,
+  "dropped_targets": 0,
+  "kept": 649,
+  "zero_grades": 15,
+  "train": 537,
+  "test": 112,
+  "unique_profiles": 435,
+  "overlap": 0,
+  "seed": 42,
+  "primary": "Linear Regression"
+}
